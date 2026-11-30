@@ -1,0 +1,41 @@
+{
+ "date": "2026-11-30",
+ "status": "AMBER",
+ "stale": {},
+ "yesterday": {
+  "lgbm_neso_residual": {
+   "mape": 0.023073368629314184,
+   "half_hours": 48
+  },
+  "neso_day_ahead": {
+   "mape": 0.0244615827294867,
+   "half_hours": 48
+  },
+  "naive_last_week": {
+   "mape": 0.06425056687198573,
+   "half_hours": 48
+  },
+  "lgbm_day_ahead": {
+   "mape": 0.08447733941285164,
+   "half_hours": 48
+  }
+ },
+ "tomorrow": {
+  "lgbm_neso_residual": {
+   "peak_mw": 38197.0,
+   "peak_period": 36,
+   "energy_gwh": 749.5135
+  },
+  "lgbm_day_ahead": {
+   "peak_mw": 38806.0,
+   "peak_period": 36,
+   "energy_gwh": 757.075
+  }
+ },
+ "rolling_mape_30d": {
+  "lgbm_day_ahead": 0.03246884574528067,
+  "lgbm_neso_residual": 0.01997247723036861,
+  "naive_last_week": 0.06593843663669988,
+  "neso_day_ahead": 0.021762511388687875
+ }
+}
