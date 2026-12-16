@@ -3,29 +3,34 @@
  "status": "GREEN",
  "stale": {},
  "yesterday": {
-  "lgbm_day_ahead": {
-   "mape": 0.01284009030163416,
-   "half_hours": 17
-  },
   "neso_day_ahead": {
-   "mape": 0.018393516068977073,
-   "half_hours": 17
+   "mape": 0.019640161528504427,
+   "half_hours": 48
+  },
+  "lgbm_day_ahead": {
+   "mape": 0.04398830399421754,
+   "half_hours": 48
   },
   "naive_last_week": {
-   "mape": 0.11338321249683864,
-   "half_hours": 17
+   "mape": 0.08052072169962528,
+   "half_hours": 48
   }
  },
  "tomorrow": {
   "lgbm_day_ahead": {
-   "peak_mw": 33317.0,
-   "peak_period": 36,
-   "energy_gwh": 684.13
+   "peak_mw": 39588.0,
+   "peak_period": 35,
+   "energy_gwh": 754.472
+  },
+  "lgbm_neso_residual": {
+   "peak_mw": 38447.0,
+   "peak_period": 35,
+   "energy_gwh": 751.157
   }
  },
  "rolling_mape_30d": {
-  "neso_day_ahead": 0.018335682472585966,
-  "lgbm_day_ahead": 0.03600667234290925,
-  "naive_last_week": 0.06243623421930726
+  "naive_last_week": 0.06152274896661326,
+  "neso_day_ahead": 0.01839620526187177,
+  "lgbm_day_ahead": 0.03713217634956914
  }
 }
