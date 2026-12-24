@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-24",
+ "status": "GREEN",
+ "stale": {},
+ "yesterday": {
+  "neso_day_ahead": {
+   "mape": 0.01872379751971014,
+   "half_hours": 48
+  },
+  "lgbm_day_ahead": {
+   "mape": 0.05038593741297687,
+   "half_hours": 48
+  },
+  "naive_last_week": {
+   "mape": 0.10526576715074058,
+   "half_hours": 48
+  }
+ },
+ "tomorrow": {
+  "lgbm_day_ahead": {
+   "peak_mw": 33256.0,
+   "peak_period": 35,
+   "energy_gwh": 649.4395
+  }
+ },
+ "rolling_mape_30d": {
+  "neso_day_ahead": 0.01737702716553131,
+  "lgbm_day_ahead": 0.04186970945457721,
+  "naive_last_week": 0.06895128197004888
+ }
+}
